@@ -9,12 +9,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Monkey Player is licensed under the MIT License, and builds are published from this repository.
 
 ### Planned
-- Windows build and installer.
+- Microsoft Store listing for Windows (signed by Microsoft, no SmartScreen prompt).
 - macOS build (Apple Silicon and Intel).
 
 ## [0.1.0] - 2026-12-06
 
 The first public build, for Ubuntu 24.04 LTS and newer (amd64).
+
+### Windows (beta, added 2026-12-07)
+- Windows 10 and 11 (x64) build of the same release: an installer (per-user, no administrator prompt, Start menu and **Open with** for every format) and a portable zip.
+- Everything is bundled: GTK 4, libmpv and FFmpeg come from MSYS2; their versions and licenses are listed in `THIRD-PARTY-NOTICES.txt`.
+- Native Windows audio (WASAPI), **Show in folder** opens File Explorer with the file selected, and settings live in `%LOCALAPPDATA%\monkeyplayer`.
+- The sound studio matches Linux: headphone surround uses FFmpeg's headphone filter with impulse responses recorded from the Linux renderer (identical to within rounding), and stereo crossfeed is tuned to the same curve.
+- Not code-signed yet: Windows shows "Windows protected your PC" on first run (**More info → Run anyway**).
 
 ### Playback
 - Plays every common video and audio format through libmpv and FFmpeg, including HEVC 10-bit HDR, AV1, Dolby Digital / Plus / TrueHD and DTS / DTS-HD.

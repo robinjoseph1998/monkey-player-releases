@@ -7,6 +7,7 @@
 [![Latest release](https://img.shields.io/github/v/release/robinjoseph1998/monkey-player-releases?style=flat-square&color=ff8a1a&label=release&labelColor=1b1b22)](https://github.com/robinjoseph1998/monkey-player-releases/releases/latest)
 &nbsp;[![MIT License](https://img.shields.io/badge/license-MIT-3fb950?style=flat-square&labelColor=1b1b22)](LICENSE)
 &nbsp;![Ubuntu 24.04+](https://img.shields.io/badge/Ubuntu-24.04%2B-E95420?style=flat-square&logo=ubuntu&logoColor=white&labelColor=1b1b22)
+&nbsp;![Windows 10 · 11 beta](https://img.shields.io/badge/Windows-10%20%C2%B7%2011%20beta-0078D4?style=flat-square&labelColor=1b1b22)
 &nbsp;![libmpv](https://img.shields.io/badge/engine-libmpv-a78bfa?style=flat-square&labelColor=1b1b22)
 &nbsp;![GTK 4](https://img.shields.io/badge/GTK-4-4A86CF?style=flat-square&logo=gtk&logoColor=white&labelColor=1b1b22)
 &nbsp;![No telemetry](https://img.shields.io/badge/telemetry-none-2dd4bf?style=flat-square&labelColor=1b1b22)
@@ -17,12 +18,12 @@
 
 <br>
 
-**Monkey Player** is a fast, good-looking video player for Linux. It plays almost any file you throw at it, decodes on the GPU, adapts its rendering to your hardware, and leaves the sound exactly as it was mastered unless you ask for more.
+**Monkey Player** is a fast, good-looking video player for Linux and Windows. It plays almost any file you throw at it, decodes on the GPU, adapts its rendering to your hardware, and leaves the sound exactly as it was mastered unless you ask for more.
 
 It's built on **libmpv** (the engine behind mpv) with a native **GTK 4** interface, and it's written in **Go**.
 
 > [!NOTE]
-> **Early access.** Ubuntu builds are available from [**Releases**](https://github.com/robinjoseph1998/monkey-player-releases/releases/latest). Windows and macOS are next on the [roadmap](#-roadmap).
+> **Early access.** Ubuntu builds and a **Windows 10/11 beta** are available from [**Releases**](https://github.com/robinjoseph1998/monkey-player-releases/releases/latest). macOS is next on the [roadmap](#-roadmap).
 
 <br>
 
@@ -32,7 +33,7 @@ It's built on **libmpv** (the engine behind mpv) with a native **GTK 4** interfa
 <tr><td width="130"><b>Video</b></td><td>H.264 · HEVC 10-bit · <b>HDR10</b> · <b>AV1</b> · VP9 · MPEG-2/4 · VC-1 · ProRes</td></tr>
 <tr><td width="130"><b>Audio</b></td><td>AAC · MP3 · <b>FLAC up to 24-bit/192 kHz</b> · Opus · Vorbis · ALAC · WMA · <b>Dolby Digital / Plus / TrueHD</b> · <b>DTS / DTS-HD</b></td></tr>
 <tr><td width="130"><b>Containers</b></td><td>MKV · MP4 · WebM · AVI · MOV · TS · FLV · WMV and more</td></tr>
-<tr><td width="130"><b>Decoding</b></td><td><b>HW</b> (VA-API zero-copy) · <b>HW+</b> (GPU with copy-back) · <b>SW</b> (CPU)</td></tr>
+<tr><td width="130"><b>Decoding</b></td><td><b>HW</b> (GPU; zero-copy VA-API on Linux) · <b>HW+</b> (GPU with copy-back) · <b>SW</b> (CPU)</td></tr>
 <tr><td width="130"><b>Picture</b></td><td>High / Balanced / Fast tiers, chosen for each video, with a frame-drop watchdog</td></tr>
 <tr><td width="130"><b>Sound</b></td><td>Untouched by default · SoX 28-bit resampling · Dolby/DTS passthrough · optional sound studio</td></tr>
 <tr><td width="130"><b>Subtitles</b></td><td>libass rendering · 7 styles · size, position and timing controls · correct Indic shaping</td></tr>
@@ -152,13 +153,17 @@ Volume up to 200% runs through a look-ahead limiter instead of hard-clipping.<br
 
 ## 📦 Install
 
+[**Ubuntu**](#-ubuntu) &nbsp;·&nbsp; [**Windows 10 / 11 (beta)**](#-windows-10--11-beta)
+
+### 🐧 Ubuntu
+
 | Requirement | Supported |
 |---|---|
 | **OS** | Ubuntu 24.04 LTS or newer (or a distribution based on it) |
 | **CPU** | 64-bit x86 (amd64) |
 | **GPU** | Optional. Intel and AMD (VA-API) or NVIDIA (NVDEC) for hardware decoding. Any machine can decode on the CPU. |
 
-### Option A · `.deb` package (recommended)
+#### Option A · `.deb` package (recommended)
 
 Download `monkey-player_<version>_amd64.deb` from the [**latest release**](https://github.com/robinjoseph1998/monkey-player-releases/releases/latest), then run:
 
@@ -168,7 +173,7 @@ sudo apt install ./monkey-player_*_amd64.deb
 
 apt installs GTK 4, libmpv and FFmpeg for you. Open **Monkey Player** from the app menu, or right-click a video and choose **Open With**.
 
-### Option B · Tarball (no sudo)
+#### Option B · Tarball (no sudo)
 
 ```bash
 tar xzf monkey-player-*-linux-amd64.tar.gz
@@ -181,19 +186,50 @@ cd monkey-player-*-linux-amd64
 > The tarball uses the system's libraries. If they're missing, install them with
 > `sudo apt install libgtk-4-1 libmpv2 ffmpeg`.
 
-### Make it your default player
+#### Make it your default player
 
 ```bash
 xdg-mime default io.github.monkeyplayer.MonkeyPlayer.desktop \
   video/mp4 video/x-matroska video/webm video/quicktime video/x-msvideo
 ```
 
-### Verify your download
+#### Verify your download
 
 Each release ships a `SHA256SUMS` file. Put it next to the downloads and run:
 
 ```bash
 sha256sum -c SHA256SUMS --ignore-missing
+```
+
+### 🪟 Windows 10 / 11 (beta)
+
+| Requirement | Supported |
+|---|---|
+| **OS** | Windows 10 or 11, 64-bit |
+| **CPU** | 64-bit x86 (x64) |
+| **GPU** | Your graphics card's own driver (Intel, AMD or NVIDIA). Everything else is bundled. |
+
+#### Option A · Installer (recommended)
+
+Download `monkey-player-<version>-windows-x64-setup.exe` from the [**latest release**](https://github.com/robinjoseph1998/monkey-player-releases/releases/latest) and run it. It installs for your user account only, with no administrator prompt, and adds Monkey Player to the Start menu and to **Open with** for every format it plays. Uninstall it from **Settings → Apps**.
+
+#### Option B · Portable zip
+
+Unzip `monkey-player-<version>-windows-x64.zip` anywhere and run `MonkeyPlayer\bin\monkey-player.exe`. Nothing is installed; delete the folder to remove it.
+
+> [!IMPORTANT]
+> The beta isn't code-signed yet, so the first time you run it Windows shows **"Windows protected your PC"**. Click **More info → Run anyway**. This happens once.
+
+#### Make it your default player
+
+**Settings → Apps → Default apps → Monkey Player**, then choose it for `.mp4`, `.mkv` and the other formats you want.
+
+#### Verify your download
+
+Each release ships a `SHA256SUMS` file covering every download. In PowerShell, compare the matching line with:
+
+```powershell
+Get-FileHash .\monkey-player-*-windows-x64-setup.exe -Algorithm SHA256
 ```
 
 <br>
@@ -208,7 +244,7 @@ sha256sum -c SHA256SUMS --ignore-missing
 | <kbd>N</kbd> <kbd>P</kbd> | Next / previous in folder | <kbd>0</kbd> – <kbd>9</kbd> | Jump to 0–90% |
 | <kbd>[</kbd> <kbd>]</kbd> | Speed −/+ 0.25× (<kbd>Backspace</kbd> resets) | <kbd>.</kbd> <kbd>,</kbd> | Frame step forward / back |
 | <kbd>V</kbd> | Next subtitle track | <kbd>A</kbd> | Next audio track |
-| <kbd>Z</kbd> <kbd>X</kbd> | Subtitle delay −/+ 0.1 s | <kbd>S</kbd> | Screenshot to `~/Pictures/Monkey Player` |
+| <kbd>Z</kbd> <kbd>X</kbd> | Subtitle delay −/+ 0.1 s | <kbd>S</kbd> | Screenshot to `Pictures/Monkey Player` |
 | <kbd>I</kbd> | Video and decoder stats | <kbd>Home</kbd> <kbd>End</kbd> | Start / end |
 | <kbd>Ctrl</kbd> <kbd>O</kbd> | Open a file | <kbd>Esc</kbd> | Leave fullscreen, or go back home |
 
@@ -224,14 +260,15 @@ sha256sum -c SHA256SUMS --ignore-missing
 
 ## 💬 Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/robinjoseph1998/monkey-player-releases/issues/new). Please include your Ubuntu version, the decoder badge shown in the player (HW, HW+ or SW) and, if possible, the output of `MONKEY_DEBUG=1 monkey-player <file>`.
+Found a bug or have an idea? [Open an issue](https://github.com/robinjoseph1998/monkey-player-releases/issues/new). Please include your Ubuntu or Windows version, the decoder badge shown in the player (HW, HW+ or SW) and, if possible, a log: on Ubuntu the output of `MONKEY_DEBUG=1 monkey-player <file>`; on Windows the file `%LOCALAPPDATA%\monkeyplayer\monkey-player.log`.
 
 <br>
 
 ## 🗺 Roadmap
 
 - [x] **Ubuntu**: `.deb` and portable tarball
-- [ ] **Windows** build and installer
+- [x] **Windows 10 / 11**: installer and portable zip (beta)
+- [ ] **Microsoft Store** listing (signed, no SmartScreen prompt)
 - [ ] **macOS** build (Apple Silicon and Intel)
 - [ ] Flatpak for every Linux distribution
 - [ ] Playlists and library search
@@ -254,7 +291,7 @@ See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 Monkey Player is released under the [**MIT License**](LICENSE). This repository hosts the official builds, release notes and documentation.
 
-The app links at runtime to libmpv, FFmpeg and GTK, which keep their own licenses (GPL / LGPL), and the bundled HRTF data carries its own [notice](docs/HRTF-NOTICE).
+The app links at runtime to libmpv, FFmpeg and GTK, which keep their own licenses (GPL / LGPL), and the bundled HRTF data carries its own [notice](docs/HRTF-NOTICE). The Windows build bundles those libraries from [MSYS2](https://www.msys2.org); each one, with its version and license, is listed in `THIRD-PARTY-NOTICES.txt` inside the download and on the release page.
 
 <br>
 

@@ -12,7 +12,7 @@
 &nbsp;![GTK 4](https://img.shields.io/badge/GTK-4-4A86CF?style=flat-square&logo=gtk&logoColor=white&labelColor=1b1b22)
 &nbsp;![No telemetry](https://img.shields.io/badge/telemetry-none-2dd4bf?style=flat-square&labelColor=1b1b22)
 
-**[Download](#-install)** &nbsp;·&nbsp; [Features](#-features) &nbsp;·&nbsp; [Sound studio](#-sound-studio) &nbsp;·&nbsp; [Screenshots](#-screenshots) &nbsp;·&nbsp; [Shortcuts](#%EF%B8%8F-keyboard--mouse) &nbsp;·&nbsp; [Roadmap](#-roadmap) &nbsp;·&nbsp; [License](#-license)
+**[Website](https://robinjoseph1998.github.io/monkey-player-releases/)** &nbsp;·&nbsp; **[Download](#-install)** &nbsp;·&nbsp; [User guide](https://robinjoseph1998.github.io/monkey-player-releases/guide.html) &nbsp;·&nbsp; [Features](#-features) &nbsp;·&nbsp; [Sound studio](#-sound-studio) &nbsp;·&nbsp; [Screenshots](#-screenshots) &nbsp;·&nbsp; [Shortcuts](#%EF%B8%8F-keyboard--mouse) &nbsp;·&nbsp; [Roadmap](#-roadmap) &nbsp;·&nbsp; [License](#-license)
 
 </div>
 
@@ -274,7 +274,7 @@ Found a bug or have an idea? [Open an issue](https://github.com/robinjoseph1998/
 - [ ] Playlists and library search
 - [ ] Online subtitle search
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+See [CHANGELOG.md](CHANGELOG.md) for what changed in each release, and the [user guide](https://robinjoseph1998.github.io/monkey-player-releases/guide.html) for how every feature works.
 
 <br>
 

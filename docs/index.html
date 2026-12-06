@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monkey Player · Every format. Smooth on any machine.</title>
+<meta name="description" content="Monkey Player is a free, fast video player for Ubuntu and Windows. It plays every format, decodes on the GPU, stays smooth on any machine and leaves your sound exactly as it was mastered.">
+<meta name="theme-color" content="#0a0a0d">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="brand/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://robinjoseph1998.github.io/monkey-player-releases/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Monkey Player: every format, smooth on any machine">
+<meta property="og:description" content="A free video player for Ubuntu and Windows with GPU decoding, adaptive quality and a measured sound studio.">
+<meta property="og:url" content="https://robinjoseph1998.github.io/monkey-player-releases/">
+<meta property="og:image" content="https://robinjoseph1998.github.io/monkey-player-releases/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-display-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Monkey Player home">
+      <img src="brand/icon.svg" alt="" width="34" height="34">
+      <span>Monkey <b>Player</b></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#sound">Sound studio</a>
+      <a href="#install">Install</a>
+      <a href="guide.html">User guide</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-ghost btn-sm" href="https://github.com/robinjoseph1998/monkey-player-releases" rel="noopener">GitHub</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ========== HERO ========== -->
+<section class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span><span data-version>v0.1.0</span> &nbsp;·&nbsp; Ubuntu + Windows beta</p>
+      <h1>Every format.<br><span class="grad">Smooth on any machine.</span></h1>
+      <p class="lead">A free video player that plays almost anything you throw at it, decodes on your GPU, adapts to your hardware, and leaves the sound <b>exactly as it was mastered</b>.</p>
+
+      <div class="cta">
+        <a class="btn btn-primary btn-lg" id="primary-dl" href="#install">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" /></svg>
+          <span id="primary-label">Download</span>
+        </a>
+        <a class="btn btn-ghost btn-lg" href="guide.html">Read the user guide</a>
+      </div>
+      <p class="cta-note" id="primary-note">Free (MIT license) · No ads · No telemetry</p>
+    </div>
+
+    <figure class="hero-art">
+      <img class="shot" fetchpriority="high" decoding="async" src="assets/img/player.webp" width="1280" height="760" alt="Monkey Player playing a video, with the control bar and decoder badge visible">
+      <img class="panel" decoding="async" src="assets/img/sound-eq.webp" width="409" height="489" alt="The sound studio panel with Clear voice, Headphone surround, Night mode and the equalizer">
+    </figure>
+  </div>
+
+  <div class="wrap">
+    <ul class="formats" aria-label="Supported formats">
+      <li>4K</li><li>HDR10</li><li>HEVC 10-bit</li><li>AV1</li><li>VP9</li><li>H.264</li><li>MKV</li><li>MP4</li><li>WebM</li><li>MOV</li><li>AVI</li><li>FLAC 24/192</li><li>Dolby TrueHD</li><li>DTS-HD</li><li>Opus</li><li>SRT · ASS</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== FEATURES ========== -->
+<section class="section" id="features">
+  <div class="wrap">
+    <p class="kicker">Features</p>
+    <h2>Built to just play.</h2>
+    <p class="section-lead">No codec packs, no settings to hunt for. Open a file and Monkey Player picks the best way to play it on your machine. <a href="guide.html">See how every feature works →</a></p>
+
+    <div class="grid3">
+      <article class="card">
+        <div class="ico o">🎬</div>
+        <h3>Plays everything</h3>
+        <p>H.264, HEVC 10-bit HDR, AV1, VP9, MPEG-2/4, VC-1 and ProRes, in MKV, MP4, WebM, AVI, MOV, TS and more. Audio from AAC and hi-res FLAC to Dolby TrueHD and DTS-HD.</p>
+      </article>
+      <article class="card">
+        <div class="ico v">⚡</div>
+        <h3>GPU decoding, with a safety net</h3>
+        <p><b>HW</b>, <b>HW+</b> and <b>SW</b> modes. If your graphics chip can't decode a file, the badge turns orange and playback simply carries on.</p>
+      </article>
+      <article class="card">
+        <div class="ico t">🧠</div>
+        <h3>Smooth on any machine</h3>
+        <p>A High, Balanced or Fast rendering tier is chosen for your hardware and for each video. If frames start dropping, a watchdog steps down within seconds.</p>
+      </article>
+      <article class="card">
+        <div class="ico o">🎧</div>
+        <h3>Original-quality audio</h3>
+        <p>Untouched by default. 28-bit SoX resampling only when it's unavoidable, and Dolby / DTS passthrough to your receiver.</p>
+      </article>
+      <article class="card">
+        <div class="ico v">💬</div>
+        <h3>Subtitles done right</h3>
+        <p>Seven styles with a clean, readable default. Size, position and timing controls, and correct shaping for Indic scripts.</p>
+      </article>
+      <article class="card">
+        <div class="ico t">🏠</div>
+        <h3>A home that remembers</h3>
+        <p>Continue watching with thumbnails and progress, your Videos and Downloads folders, and the next episode plays on its own.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SOUND ========== -->
+<section class="section sound" id="sound">
+  <div class="wrap sound-in">
+    <div>
+      <p class="kicker">Sound studio</p>
+      <h2>Five enhancements.<br>Every number measured.</h2>
+      <p class="section-lead">All effects are off until you turn them on. Each figure below comes from automated tests that play real audio through the engine, on Linux and on Windows.</p>
+      <div class="stats">
+        <div class="stat o"><b>+6.2<small>dB</small></b><span>Clear voice</span><em>Dialogue up, music and bass untouched</em></div>
+        <div class="stat v"><b>3D<small>5.1 · 7.1</small></b><span>Headphone surround</span><em>Binaural MIT KEMAR, crossfeed for stereo</em></div>
+        <div class="stat t"><b>16<small>dB</small></b><span>Night mode</span><em>Loud-to-quiet gap made narrower</em></div>
+        <div class="stat w"><b>200<small>%</small></b><span>Clean boost</span><em>Peaks held at −0.5 dBFS, zero clipping</em></div>
+      </div>
+      <p class="fine">Plus a 7-band equalizer with five presets that changes the sound instantly, while the video keeps playing.</p>
+    </div>
+    <figure class="sound-art">
+      <img loading="lazy" decoding="async" src="assets/img/sound.webp" width="1280" height="760" alt="The sound studio open over a playing video">
+    </figure>
+  </div>
+</section>
+
+<!-- ========== SCREENSHOTS ========== -->
+<section class="section" id="screens">
+  <div class="wrap">
+    <p class="kicker">A closer look</p>
+    <h2>Clean, dark, out of your way.</h2>
+    <div class="gallery">
+      <figure><img src="assets/img/home.webp" width="1280" height="760" loading="lazy" decoding="async" alt="Home screen with Continue watching and your video folders"><figcaption>Home: continue where you left off</figcaption></figure>
+      <figure><img src="assets/img/seek.webp" width="1280" height="760" loading="lazy" decoding="async" alt="Seek popup showing stacked skips"><figcaption>Seeking: presses stack up</figcaption></figure>
+      <figure><img src="assets/img/card-menu.webp" width="1280" height="760" loading="lazy" decoding="async" alt="Card menu with Show in folder, Remove and Delete permanently"><figcaption>Library cards: show, remove or delete</figcaption></figure>
+      <figure><img src="assets/img/windows-home.webp" width="1024" height="768" loading="lazy" decoding="async" alt="Monkey Player running on Windows, with the Windows taskbar visible"><figcaption>Real screenshot, running on Windows</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== INSTALL ========== -->
+<section class="section install" id="install">
+  <div class="wrap">
+    <p class="kicker">Installation guide</p>
+    <h2>Up and running in a minute.</h2>
+    <p class="section-lead">Pick your system. Everything Monkey Player needs is included or installed for you.</p>
+
+    <div class="tabs" role="tablist" aria-label="Operating system">
+      <button role="tab" id="tab-windows" aria-controls="panel-windows" aria-selected="true">Windows<span class="tv">&nbsp;10 / 11</span> <span class="pill beta">beta</span></button>
+      <button role="tab" id="tab-ubuntu" aria-controls="panel-ubuntu" aria-selected="false" tabindex="-1">Ubuntu</button>
+      <button role="tab" id="tab-mac" aria-controls="panel-mac" aria-selected="false" tabindex="-1">macOS</button>
+    </div>
+
+    <!-- Windows -->
+    <div class="panel-os" role="tabpanel" id="panel-windows" aria-labelledby="tab-windows">
+      <div class="dl-row">
+        <a class="dl primary" data-asset="winexe" href="https://github.com/robinjoseph1998/monkey-player-releases/releases/download/v0.1.0/monkey-player-0.1.0-windows-x64-setup.exe">
+          <span class="dl-t">Installer <span class="rec">Recommended</span></span>
+          <span class="dl-f" data-name="winexe">monkey-player-0.1.0-windows-x64-setup.exe</span>
+          <span class="dl-s" data-size="winexe">59.6 MB</span>
+        </a>
+        <a class="dl" data-asset="winzip" href="https://github.com/robinjoseph1998/monkey-player-releases/releases/download/v0.1.0/monkey-player-0.1.0-windows-x64.zip">
+          <span class="dl-t">Portable zip</span>
+          <span class="dl-f" data-name="winzip">monkey-player-0.1.0-windows-x64.zip</span>
+          <span class="dl-s" data-size="winzip">86.2 MB</span>
+        </a>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h3>Download the installer</h3>
+          <p>Click <b>Installer</b> above. Your browser may ask whether to keep the file; choose <b>Keep</b>.</p>
+        </li>
+        <li>
+          <h3>Run it, and get past the blue warning</h3>
+          <p>The beta isn't code-signed yet, so the first time you run it Windows shows <b>“Windows protected your PC”</b>. Click <b>More info</b>, then <b>Run anyway</b>. You'll only see this once.</p>
+          <div class="ss" role="img" aria-label="Illustration: the Windows protected your PC screen. Click More info, then Run anyway.">
+            <div class="ss-win">
+              <p class="ss-title">Windows protected your PC</p>
+              <p class="ss-text">Microsoft Defender SmartScreen prevented an unrecognised app from starting. Running this app might put your PC at risk.</p>
+              <p class="ss-more"><span class="hl">More info</span> <span class="tag1">1</span></p>
+              <div class="ss-btns"><span class="ss-btn hl2">Run anyway <span class="tag1">2</span></span><span class="ss-btn ss-dark">Don't run</span></div>
+            </div>
+            <p class="ss-cap">Illustration · the real screen is blue and says the same thing</p>
+          </div>
+        </li>
+        <li>
+          <h3>Click Install</h3>
+          <p>It installs for your account only, with no administrator prompt, and adds Monkey Player to the Start menu and to <b>Open with</b> for every format it plays. Tick <b>Create a desktop shortcut</b> if you want one.</p>
+        </li>
+        <li>
+          <h3>Make it your default player <span class="opt">optional</span></h3>
+          <p>Open <b>Settings → Apps → Default apps → Monkey Player</b> and choose it for <code>.mp4</code>, <code>.mkv</code> and the other formats you watch. Windows doesn't let any installer do this for you.</p>
+        </li>
+      </ol>
+
+      <div class="cols2">
+        <div class="note">
+          <h4>Portable zip instead</h4>
+          <p>Unzip it anywhere and run <code>MonkeyPlayer\bin\monkey-player.exe</code>. Nothing is installed; delete the folder to remove it.</p>
+        </div>
+        <div class="note">
+          <h4>Uninstall</h4>
+          <p><b>Settings → Apps → Installed apps → Monkey Player → Uninstall.</b> Your history and settings stay in <code>%LOCALAPPDATA%\monkeyplayer</code>; delete that folder too for a clean slate.</p>
+        </div>
+      </div>
+
+      <table class="req">
+        <caption>Requirements</caption>
+        <tr><th>System</th><td>Windows 10 or 11, 64-bit</td></tr>
+        <tr><th>Processor</th><td>64-bit x86 (x64)</td></tr>
+        <tr><th>Graphics</th><td>Your Intel, AMD or NVIDIA graphics driver. Everything else is bundled.</td></tr>
+      </table>
+    </div>
+
+    <!-- Ubuntu -->
+    <div class="panel-os" role="tabpanel" id="panel-ubuntu" aria-labelledby="tab-ubuntu" hidden>
+      <div class="dl-row">
+        <a class="dl primary" data-asset="deb" href="https://github.com/robinjoseph1998/monkey-player-releases/releases/download/v0.1.0/monkey-player_0.1.0_amd64.deb">
+          <span class="dl-t">.deb package <span class="rec">Recommended</span></span>
+          <span class="dl-f" data-name="deb">monkey-player_0.1.0_amd64.deb</span>
+          <span class="dl-s" data-size="deb">3.3 MB</span>
+        </a>
+        <a class="dl" data-asset="tar" href="https://github.com/robinjoseph1998/monkey-player-releases/releases/download/v0.1.0/monkey-player-0.1.0-linux-amd64.tar.gz">
+          <span class="dl-t">Tarball <span class="sub">no sudo</span></span>
+          <span class="dl-f" data-name="tar">monkey-player-0.1.0-linux-amd64.tar.gz</span>
+          <span class="dl-s" data-size="tar">4.1 MB</span>
+        </a>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <h3>Download the .deb package</h3>
+          <p>Click <b>.deb package</b> above. It lands in your <b>Downloads</b> folder.</p>
+        </li>
+        <li>
+          <h3>Install it</h3>
+          <p>Open a terminal in your Downloads folder and run the line below. apt also installs GTK&nbsp;4, libmpv and FFmpeg if you don't have them.</p>
+          <div class="code"><pre><code>sudo apt install ./<span data-name="deb">monkey-player_0.1.0_amd64.deb</span></code></pre><button class="copy" type="button">Copy</button></div>
+        </li>
+        <li>
+          <h3>Open it</h3>
+          <p>Find <b>Monkey Player</b> in your app menu, or right-click any video and choose <b>Open With</b>.</p>
+        </li>
+        <li>
+          <h3>Make it your default player <span class="opt">optional</span></h3>
+          <div class="code"><pre><code>xdg-mime default io.github.monkeyplayer.MonkeyPlayer.desktop \
+  video/mp4 video/x-matroska video/webm video/quicktime video/x-msvideo</code></pre><button class="copy" type="button">Copy</button></div>
+        </li>
+      </ol>
+
+      <div class="cols2">
+        <div class="note">
+          <h4>Tarball instead (no sudo)</h4>
+          <div class="code sm"><pre><code>tar xzf monkey-player-*-linux-amd64.tar.gz
+cd monkey-player-*-linux-amd64
+./install.sh</code></pre><button class="copy" type="button">Copy</button></div>
+          <p>It installs into <code>~/.local</code> and uses the system's libraries: <code>sudo apt install libgtk-4-1 libmpv2 ffmpeg</code> if any are missing.</p>
+        </div>
+        <div class="note">
+          <h4>Uninstall</h4>
+          <div class="code sm"><pre><code>sudo apt remove monkey-player</code></pre><button class="copy" type="button">Copy</button></div>
+          <p>For the tarball, run <code>./uninstall.sh</code> from its folder. History and settings live in <code>~/.local/state/monkeyplayer</code>.</p>
+        </div>
+      </div>
+
+      <table class="req">
+        <caption>Requirements</caption>
+        <tr><th>System</th><td>Ubuntu 24.04 LTS or newer, or a distribution based on it</td></tr>
+        <tr><th>Processor</th><td>64-bit x86 (amd64)</td></tr>
+        <tr><th>Graphics</th><td>Optional. Intel and AMD (VA-API) or NVIDIA (NVDEC) decode in hardware; any machine can decode on the CPU.</td></tr>
+      </table>
+    </div>
+
+    <!-- macOS -->
+    <div class="panel-os" role="tabpanel" id="panel-mac" aria-labelledby="tab-mac" hidden>
+      <div class="soon">
+        <h3>macOS is next on the roadmap</h3>
+        <p>A build for Apple Silicon and Intel Macs is planned. Use <b>Watch → Custom → Releases</b> on the <a href="https://github.com/robinjoseph1998/monkey-player-releases" rel="noopener">GitHub repository</a> to hear the moment it's out.</p>
+      </div>
+    </div>
+
+    <details class="verify">
+      <summary>Verify your download <span class="opt">optional</span></summary>
+      <p>Every release ships a <a data-asset="sums" href="https://github.com/robinjoseph1998/monkey-player-releases/releases/download/v0.1.0/SHA256SUMS"><code>SHA256SUMS</code></a> file. Put it next to your download and compare:</p>
+      <div class="cols2">
+        <div><h4>Ubuntu</h4><div class="code sm"><pre><code>sha256sum -c SHA256SUMS --ignore-missing</code></pre><button class="copy" type="button">Copy</button></div></div>
+        <div><h4>Windows (PowerShell)</h4><div class="code sm"><pre><code>Get-FileHash .\monkey-player-*-setup.exe -Algorithm SHA256</code></pre><button class="copy" type="button">Copy</button></div></div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ========== KEYS ========== -->
+<section class="section" id="keys">
+  <div class="wrap">
+    <p class="kicker">Keyboard &amp; mouse</p>
+    <h2>Fast hands welcome.</h2>
+    <div class="keys">
+      <div><kbd>Space</kbd><span>Play / pause</span></div>
+      <div><kbd>F</kbd><span>Fullscreen</span></div>
+      <div><kbd>←</kbd><kbd>→</kbd><span>Seek 5 s (Shift: 30 s)</span></div>
+      <div><kbd>↑</kbd><kbd>↓</kbd><span>Volume, up to a clean 200%</span></div>
+      <div><kbd>N</kbd><kbd>P</kbd><span>Next / previous in folder</span></div>
+      <div><kbd>[</kbd><kbd>]</kbd><span>Speed −/+ 0.25×</span></div>
+      <div><kbd>V</kbd><kbd>A</kbd><span>Next subtitle / audio track</span></div>
+      <div><kbd>S</kbd><span>Screenshot to Pictures</span></div>
+      <div><kbd>I</kbd><span>Video and decoder stats</span></div>
+      <div><kbd>2×</kbd><span>Double-click the left / right side: skip 10 s</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ ========== -->
+<section class="section" id="faq">
+  <div class="wrap"><div class="narrow">
+    <p class="kicker">FAQ</p>
+    <h2>Questions, answered.</h2>
+
+    <details><summary>Is it really free?</summary>
+      <p>Yes. Monkey Player is free under the MIT License, with no ads and no accounts. It never connects to the internet on its own and sends no telemetry.</p></details>
+
+    <details><summary>Why does Windows say “Windows protected your PC”?</summary>
+      <p>The Windows beta isn't code-signed yet, so SmartScreen doesn't recognise it. Click <b>More info → Run anyway</b>. A Microsoft Store version, signed by Microsoft and without this screen, is on the roadmap.</p></details>
+
+    <details><summary>Is there a macOS version?</summary>
+      <p>Not yet. It's next on the roadmap, for both Apple Silicon and Intel Macs.</p></details>
+
+    <details><summary>What do HW, HW+ and SW mean?</summary>
+      <p><b>HW</b> decodes on your graphics chip: least CPU, best battery. <b>HW+</b> also uses the GPU but copies frames back; try it if HW shows glitches. <b>SW</b> decodes on the CPU and plays anything. Click the badge in the player to switch; if it turns orange, the GPU couldn't handle that file and the CPU took over.</p></details>
+
+    <details><summary>A video stutters. What can I do?</summary>
+      <p>Monkey Player already lowers its rendering tier when frames drop. Press <kbd>I</kbd> to see the decoder and dropped frames, try the <b>HW</b> or <b>HW+</b> badge, and on Windows make sure your graphics driver is installed and up to date.</p></details>
+
+    <details><summary>I can't hear anything, or it plays on the wrong speakers.</summary>
+      <p>Monkey Player uses your system's output. On Windows, click the speaker icon in the taskbar and pick a device; on Ubuntu, open <b>Settings → Sound</b>. If you plugged headphones in mid-video, pause and play again.</p></details>
+
+    <details><summary>Where are my settings and logs?</summary>
+      <p>Ubuntu: <code>~/.local/state/monkeyplayer</code>. Windows: <code>%LOCALAPPDATA%\monkeyplayer</code>, where <code>monkey-player.log</code> is the file to attach to a bug report.</p></details>
+
+    <details><summary>How do I report a bug or suggest a feature?</summary>
+      <p><a href="https://github.com/robinjoseph1998/monkey-player-releases/issues/new" rel="noopener">Open an issue on GitHub</a>. Include your Ubuntu or Windows version, the decoder badge (HW, HW+ or SW) and, on Windows, the log file above.</p></details>
+  </div></div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="final">
+  <div class="wrap final-in">
+    <img src="brand/icon.svg" alt="" width="64" height="64">
+    <h2>Press play.</h2>
+    <p>Free for Ubuntu and Windows. <span data-version>v0.1.0</span></p>
+    <div class="cta center">
+      <a class="btn btn-primary btn-lg" href="#install">Get Monkey Player</a>
+      <a class="btn btn-ghost btn-lg" href="https://github.com/robinjoseph1998/monkey-player-releases/blob/main/CHANGELOG.md" rel="noopener">What's new</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Monkey Player · MIT License · Built on <a href="https://mpv.io" rel="noopener">mpv</a>, <a href="https://ffmpeg.org" rel="noopener">FFmpeg</a> and <a href="https://gtk.org" rel="noopener">GTK&nbsp;4</a></p>
+    <p><a href="https://github.com/robinjoseph1998/monkey-player-releases" rel="noopener">GitHub</a> · <a href="https://github.com/robinjoseph1998/monkey-player-releases/releases" rel="noopener">All releases</a> · <a href="https://github.com/robinjoseph1998/monkey-player-releases/issues" rel="noopener">Issues</a></p>
+    <p class="made">Made with 🍌 and a lot of frame-drop graphs.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

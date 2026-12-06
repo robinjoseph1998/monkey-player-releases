@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#FF7A1A"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A4A2A"/>
+      <stop offset="1" stop-color="#4E2C17"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#bg)"/>
+  <!-- ears -->
+  <circle cx="27" cy="62" r="15" fill="url(#fur)"/>
+  <circle cx="101" cy="62" r="15" fill="url(#fur)"/>
+  <circle cx="27" cy="62" r="8" fill="#F2C9A0"/>
+  <circle cx="101" cy="62" r="8" fill="#F2C9A0"/>
+  <!-- head -->
+  <circle cx="64" cy="64" r="38" fill="url(#fur)"/>
+  <!-- face mask -->
+  <path d="M64 44c-6-9-26-9-27 6-1 9 4 13 4 13-6 6-7 26 23 27 30-1 29-21 23-27 0 0 5-4 4-13-1-15-21-15-27-6z" fill="#F2C9A0"/>
+  <!-- eyes -->
+  <circle cx="52" cy="57" r="5.5" fill="#24140A"/>
+  <circle cx="76" cy="57" r="5.5" fill="#24140A"/>
+  <circle cx="53.8" cy="55.2" r="1.8" fill="#fff"/>
+  <circle cx="77.8" cy="55.2" r="1.8" fill="#fff"/>
+  <!-- play-button nose/mouth -->
+  <path d="M58 70.5v13l11.5-6.5z" fill="#FF7A1A"/>
+</svg>

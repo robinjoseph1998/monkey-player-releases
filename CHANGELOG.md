@@ -9,6 +9,12 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 - Microsoft Store listing for Windows (signed by Microsoft, no SmartScreen prompt).
 - macOS build (Apple Silicon and Intel).
 
+## [0.1.2] - 2026-12-20
+
+### Fixed
+- A crash no longer loses your place in a video, the Continue watching list or your settings: they are now saved about every 15 seconds during playback and whenever you pause, not only when you close the player.
+- Linux: opening a video no longer sometimes freezes the app on systems where PipeWire isn't running.
+
 ## [0.1.1] - 2026-12-20
 
 ### Changed
@@ -52,6 +58,7 @@ The first public build, for Ubuntu 24.04 LTS and newer (amd64).
 ### Packaging
 - `.deb` package, a per-user tarball with install and uninstall scripts, and `SHA256SUMS`.
 
-[Unreleased]: https://github.com/robinjoseph1998/monkey-player-releases/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/robinjoseph1998/monkey-player-releases/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/robinjoseph1998/monkey-player-releases/releases/tag/v0.1.2
 [0.1.1]: https://github.com/robinjoseph1998/monkey-player-releases/releases/tag/v0.1.1
 [0.1.0]: https://github.com/robinjoseph1998/monkey-player-releases/releases/tag/v0.1.0

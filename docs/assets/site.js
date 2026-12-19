@@ -13,7 +13,7 @@
     : /Mac/i.test(plat) ? 'mac'
     : /Linux|X11|CrOS/i.test(plat + ua) ? 'ubuntu' : 'unknown';
 
-  // ---------- release assets (static v0.1.1 fallback, refreshed from GitHub) ----------
+  // ---------- release assets (static v0.1.2 fallback, refreshed from GitHub) ----------
   const assets = {
     winexe: { re: /-windows-x64-setup\.exe$/ }, winzip: { re: /-windows-x64\.zip$/ },
     deb: { re: /_amd64\.deb$/ }, tar: { re: /-linux-amd64\.tar\.gz$/ }, sums: { re: /^SHA256SUMS$/ },
@@ -52,7 +52,7 @@
         $$(`[data-size="${key}"]`).forEach((el) => (el.textContent = mb(hit.size)));
       }
       setPrimary();
-    } catch (_) { /* offline or rate-limited: the static v0.1.1 links still work */ }
+    } catch (_) { /* offline or rate-limited: the static v0.1.2 links still work */ }
   }
 
   // ---------- install tabs ----------

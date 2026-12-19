@@ -5,12 +5,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
-### Changed
-- Monkey Player is licensed under the MIT License, and builds are published from this repository.
-
 ### Planned
 - Microsoft Store listing for Windows (signed by Microsoft, no SmartScreen prompt).
 - macOS build (Apple Silicon and Intel).
+
+## [0.1.1] - 2026-12-20
+
+### Changed
+- Monkey Player is licensed under the MIT License, and builds are published from this repository.
+
+### Fixed
+- Going back to the home screen right after a video ended, or failed to open, no longer starts the next one in the background.
+- Rewinding after the end of a video now plays from where you rewound to, instead of restarting or skipping to the next file.
+- Picture quality no longer steps down because of a few dropped frames spread far apart.
 
 ## [0.1.0] - 2026-12-06
 
@@ -45,5 +52,6 @@ The first public build, for Ubuntu 24.04 LTS and newer (amd64).
 ### Packaging
 - `.deb` package, a per-user tarball with install and uninstall scripts, and `SHA256SUMS`.
 
-[Unreleased]: https://github.com/robinjoseph1998/monkey-player-releases/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/robinjoseph1998/monkey-player-releases/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/robinjoseph1998/monkey-player-releases/releases/tag/v0.1.1
 [0.1.0]: https://github.com/robinjoseph1998/monkey-player-releases/releases/tag/v0.1.0
